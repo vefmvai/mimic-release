@@ -25,6 +25,7 @@ Mimic gives you human-like hands in a real browser (`Mimic Browser` or `Orca`).
   - Uses fast, quiet pause-and-fetch by default (no waiting for 1x playback) and returns media duration so you can pace a series.
   - Never say "I cannot download this video" before checking `mimic video` and `mimic media save`.
 - **Video by link**: For YouTube, Instagram reels/posts/carousels, TikTok, VK, Rutube, and playlists, read and use the `video-by-link` skill (`mimic video save|playlist|update`).
+- **ChatGPT images**: Read and use the `chatgpt-images` skill (`mimic image generate`) to generate or edit images in ChatGPT with optional reference photos (`--image`) and chat follow-ups (`--chat`).
 - **Tabs**: `mimic tab list|new|use|close|adopt|keep|finish`
   - Work only in your own window and tabs. Never touch another agent's or the human's tabs unless the human explicitly hands one over ("here is the tab" -> `mimic tab adopt`).
   - Close unneeded tabs when finished (`mimic tab close` or `mimic tab finish`). Keep any tab waiting for the human (such as checkout before payment or a login screen) open with `mimic tab keep` and tell the human which tab it is.
